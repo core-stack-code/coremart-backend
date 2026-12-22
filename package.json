@@ -4,9 +4,9 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "dev": "tsx watch --clear-screen=false src/server.ts",
-    "build": "tsc && tsc-alias -p tsconfig.json -f -fe .js",
-    "start": "node dist/src/server.js",
+    "dev": "node init && tsx watch --clear-screen=false src/server.ts",
+    "build": "node init && tsc && tsc-alias -p tsconfig.json -f -fe .js",
+    "start": "node init && node dist/src/server.js",
     "test": "vitest run",
     "worker-dev": "tsx watch --clear-screen=false src/core/lib/jobs/worker/workers.ts",
     "worker": "node dist/src/core/lib/jobs/worker/workers.js",
